@@ -1,3 +1,4 @@
 sidebar here:<br>
-[home](home)
-[another page](another-page)
+[home](home)<br>
+[another page](another-page)<br>
+end of sidebar alx example
