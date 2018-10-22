@@ -1,3 +1,3 @@
-sidebar here:
-(home)
-(another-page)
+sidebar here:</br>
+[home](home)
+[another page](another-page)
