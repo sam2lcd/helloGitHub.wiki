@@ -1,1 +1,1 @@
-that links back to [home](home )
+that links back to [home](home)
